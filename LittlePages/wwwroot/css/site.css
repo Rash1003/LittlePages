@@ -1,0 +1,191 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* LittlePages - Soft Coquette Theme */
+
+body {
+    background-color: #fff7f8;
+    color: #70535e;
+    font-family: Georgia, serif;
+}
+
+.welcome-section {
+    text-align: center;
+    padding: 100px 20px;
+    margin: 40px auto;
+    max-width: 900px;
+    background-color: #fff0f3;
+    border: 1px solid #f2d5df;
+    border-radius: 25px;
+}
+
+.welcome-label {
+    color: #bd8298;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.welcome-section h1 {
+    color: #b76e89;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.welcome-description {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.scrapbook-button {
+    display: inline-block;
+    background-color: #d99aaf;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .scrapbook-button:hover {
+        background-color: #bd7893;
+        color: white;
+    }
+
+.decoration {
+    margin-top: 35px;
+    color: #ce91a7;
+    font-size: 25px;
+}
+
+/* LittlePages - Memories Page */
+
+.memories-page {
+    max-width: 1050px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.memories-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.memories-label {
+    color: #bd8298;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.memories-header h1 {
+    color: #b76e89;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.memories-header p {
+    color: #8d6c79;
+}
+
+.memories-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+    .memories-toolbar h3 {
+        color: #a96882;
+    }
+
+.empty-memories {
+    text-align: center;
+    background: #fff0f3;
+    border: 1px dashed #dba9ba;
+    border-radius: 22px;
+    padding: 65px 20px;
+}
+
+.empty-icon {
+    color: #ce91a7;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.empty-memories h3 {
+    color: #b76e89;
+}
+
+.empty-memories p {
+    color: #8d6c79;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.memory-card {
+    background: #fff0f3;
+    border: 1px solid #f2d5df;
+    border-radius: 20px;
+    padding: 25px;
+    min-height: 190px;
+    box-shadow: 0 5px 15px rgba(180, 120, 145, 0.08);
+}
+
+.memory-card-decoration {
+    color: #ce91a7;
+    text-align: right;
+    font-size: 20px;
+}
+
+.memory-card h3 {
+    color: #b76e89;
+}
+
+.memory-card p {
+    color: #806472;
+    line-height: 1.7;
+}
+
+.memory-details {
+    display: flex;
+    justify-content: space-between;
+    color: #bd8298;
+    font-size: 13px;
+    margin-top: 20px;
+}

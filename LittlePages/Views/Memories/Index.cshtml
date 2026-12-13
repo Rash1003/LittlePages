@@ -1,0 +1,67 @@
+﻿@model IEnumerable<LittlePages.Models.Memory>
+
+@{
+    ViewData["Title"] = "My Memories";
+}
+
+<div class="memories-page">
+
+    <div class="memories-header">
+        <p class="memories-label">YOUR LITTLE COLLECTION ♡</p>
+
+        <h1>My Memories</h1>
+
+        <p>
+            Every little moment deserves a special place.
+        </p>
+    </div>
+
+    <div class="memories-toolbar">
+        <h3>My scrapbook ✿</h3>
+
+        <a asp-controller="Memories"
+           asp-action="Create"
+           class="scrapbook-button">
+            + Add a Memory
+        </a>
+    </div>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="empty-memories">
+            <div class="empty-icon">♡</div>
+
+            <h3>Your scrapbook is waiting!</h3>
+
+            <p>
+                You haven't saved any memories yet.
+                Start collecting your favourite moments.
+            </p>
+        </div>
+    }
+    else
+    {
+        <div class="memory-grid">
+
+            @foreach (var memory in Model)
+            {
+                <div class="memory-card">
+
+                    <div class="memory-card-decoration">♡</div>
+
+                    <h3>@memory.Title</h3>
+
+                    <p>@memory.Description</p>
+
+                    <div class="memory-details">
+                        <span>@memory.Date.ToString("dd MMM yyyy")</span>
+                        <span>@memory.Mood</span>
+                    </div>
+
+                </div>
+            }
+
+        </div>
+    }
+
+</div>
