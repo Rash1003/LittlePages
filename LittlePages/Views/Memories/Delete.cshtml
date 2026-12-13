@@ -1,0 +1,54 @@
+﻿@model LittlePages.Models.Memory
+
+@{
+    ViewData["Title"] = "Delete Memory";
+}
+
+<div class="create-memory-page">
+
+    <div class="create-memory-header">
+        <p class="memories-label">A LITTLE GOODBYE ♡</p>
+
+        <h1>Delete This Memory?</h1>
+
+        <p>Are you sure you want to remove this memory from your scrapbook?</p>
+    </div>
+
+    <div class="memory-form-card delete-confirmation-card">
+
+        <div class="delete-heart">♡</div>
+
+        <h2>@Model.Title</h2>
+
+        <p>@Model.Description</p>
+
+        <div class="memory-details">
+            <span>@Model.Date.ToString("dd MMM yyyy")</span>
+            <span>@Model.Mood</span>
+        </div>
+
+        <p class="delete-warning">
+            This memory will be permanently deleted from your scrapbook.
+        </p>
+
+        <form asp-action="Delete" method="post">
+
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-buttons">
+
+                <button type="submit" class="delete-button">
+                    Yes, Delete Memory
+                </button>
+
+                <a asp-action="Index" class="cancel-button">
+                    Keep My Memory ♡
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>

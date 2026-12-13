@@ -49,6 +49,13 @@
 
                     <div class="memory-card-decoration">♡</div>
 
+                    @if (!string.IsNullOrWhiteSpace(memory.ImageUrl))
+                    {
+                        <img src="@memory.ImageUrl"
+                             alt="@memory.Title"
+                             class="memory-image" />
+                    }
+
                     <h3>@memory.Title</h3>
 
                     <p>@memory.Description</p>
@@ -56,6 +63,23 @@
                     <div class="memory-details">
                         <span>@memory.Date.ToString("dd MMM yyyy")</span>
                         <span>@memory.Mood</span>
+                    </div>
+                    <div class="memory-actions">
+                        <a asp-controller="Memories"
+                           asp-action="Edit"
+                           asp-route-id="@memory.Id"
+                           class="edit-button">
+                            ✎ Edit Memory
+                      
+                        </a>
+
+                        <a asp-controller="Memories"
+                           asp-action="Delete"
+                           asp-route-id="@memory.Id"
+                           class="delete-card-button">
+                            ♡ Delete Memory
+                        </a>
+
                     </div>
 
                 </div>

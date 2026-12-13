@@ -1,0 +1,79 @@
+﻿@model LittlePages.Models.Memory
+
+@{
+    ViewData["Title"] = "Add a Memory";
+}
+
+<div class="create-memory-page">
+
+    <div class="create-memory-header">
+        <p class="memories-label">A MOMENT TO REMEMBER ♡</p>
+        <h1>Add a Little Memory</h1>
+        <p>Capture something lovely before it becomes a yesterday.</p>
+    </div>
+
+    <div class="memory-form-card">
+
+        <form asp-action="Create" method="post">
+
+            <div class="form-group">
+                <label asp-for="Title">Memory Title ♡</label>
+                <input asp-for="Title"
+                       class="form-control"
+                       placeholder="e.g. A beautiful Sunday..." />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Description">Your Story ✿</label>
+                <textarea asp-for="Description"
+                          class="form-control"
+                          rows="4"
+                          placeholder="Write about this lovely moment..."></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Date">When did it happen?</label>
+                <input asp-for="Date" type="date" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Mood">How did you feel?</label>
+                <select asp-for="Mood" class="form-control">
+                    <option value="Happy">Happy ♡</option>
+                    <option value="Excited">Excited ✨</option>
+                    <option value="Peaceful">Peaceful 🌷</option>
+                    <option value="Nostalgic">Nostalgic 🦢</option>
+                    <option value="Grateful">Grateful ✿</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ImageUrl">Image URL (Optional)</label>
+                <input asp-for="ImageUrl"
+                       class="form-control"
+                       placeholder="Paste an image URL..." />
+            </div>
+
+            <div class="form-buttons">
+
+                <button type="submit" class="scrapbook-button">
+                    Save My Memory ♡
+                </button>
+
+                <a asp-action="Index" class="cancel-button">
+                    Cancel
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
